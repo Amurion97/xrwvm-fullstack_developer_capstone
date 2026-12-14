@@ -127,3 +127,10 @@ dmypy.json
 
 # Pyre type checker
 .pyre/
+
+# Capstone local submissions & agent artifacts
+.cursor/
+HANDOFF.md
+submissions/
+/Screenshot*.png
+
