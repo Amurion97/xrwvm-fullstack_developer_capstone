@@ -1,6 +1,7 @@
-from flask import Flask
+import os
+from flask import Flask, jsonify
 from nltk.sentiment import SentimentIntensityAnalyzer
-import json
+
 app = Flask("Sentiment Analyzer")
 
 sia = SentimentIntensityAnalyzer()
@@ -26,10 +27,10 @@ def analyze_sentiment(input_txt):
         res = "negative"
     elif (neu > neg and neu > pos):
         res = "neutral"
-    res = json.dumps({"sentiment": res})
-    print(res)
-    return res
+    return jsonify({"sentiment": res})
 
+
+port = int(os.environ.get("PORT", 5050))
 
 if __name__ == "__main__":
-    app.run(debug=True)
+    app.run(debug=True, host="0.0.0.0", port=port)

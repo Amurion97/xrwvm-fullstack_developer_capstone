@@ -133,4 +133,5 @@ dmypy.json
 HANDOFF.md
 submissions/
 /Screenshot*.png
+node_modules/
 
