@@ -1,4 +1,7 @@
-# Dealerships Review & Car Management Web Application
+# fullstack_developer_capstone: Dealerships Review & Car Management Web Application
+
+**Project Name**: `fullstack_developer_capstone`  
+**Repository Name**: `xrwvm-fullstack_developer_capstone`
 
 A full-stack web application designed for a national car dealership network. The platform allows visitors to explore dealerships across the United States, browse car makes and models, read customer reviews enriched with sentiment analysis, and submit their own dealer reviews.
 
